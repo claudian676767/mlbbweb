@@ -49,9 +49,12 @@
  "aspect": "9:16",
  "footage": {
   "allowed": "footage supplied by the campaign (Google Drive file)",
-  "files": [],
+  "files": [
+   "bag-was-stolen-extended_9x16.mp4"
+  ],
   "sources": [
-   "https://drive.google.com/file/d/1UnEzyWbzMLVLg3UxXnnQt3PGalm_fFYF/view"
+   "https://drive.google.com/file/d/1UnEzyWbzMLVLg3UxXnnQt3PGalm_fFYF/view",
+   "https://www.mediafire.com/file/ryvd6bcglbkq81s/"
   ],
   "recency_days": null
  },
