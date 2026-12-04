@@ -1,0 +1,67 @@
+{
+ "id": "clouted-man-with-the-bag",
+ "name": "The Man with the Bag",
+ "brand": "Prime Video",
+ "marketplace": "Content Rewards",
+ "brief_file": "brief.txt",
+ "brief_date": "2026-12-04",
+ "currency": "USD",
+ "platforms": {
+  "TIKTOK": {
+   "rate_per_1k": 1.15
+  },
+  "INSTAGRAM": {
+   "rate_per_1k": 1.15
+  },
+  "YOUTUBE": {
+   "rate_per_1k": 1.15
+  }
+ },
+ "min_payout": 1.15,
+ "cap_per_clip": 250,
+ "budget_total": 6000,
+ "budget_remaining": 6000,
+ "budget_checked_at": "2026-12-04T14:30:00Z",
+ "fee_pct": null,
+ "window_days": null,
+ "window_from": "threshold",
+ "days_live": null,
+ "submit_within_minutes": null,
+ "caption": {
+  "disclosure": "#ad",
+  "hashtags": [
+   "#TheManwiththeBag",
+   "#PrimeVideoPartner"
+  ],
+  "mentions": [],
+  "links": []
+ },
+ "on_screen": {
+  "disclosure": "Paid partnership with Prime Video",
+  "disclosure_seconds": 4,
+  "watermark": null
+ },
+ "bio": null,
+ "length": {
+  "min_s": 15,
+  "max_s": 60
+ },
+ "aspect": "9:16",
+ "footage": {
+  "allowed": "approved footage and artwork from the supplied content folder only, including thumbnails",
+  "files": [
+   "bag-was-stolen-extended_9x16.mp4"
+  ],
+  "sources": [
+   "https://drive.google.com/drive/folders/1zA07_aR8_a1ILVPSc8Jecj9rk5eZPfzQ"
+  ],
+  "recency_days": null
+ },
+ "audience": null,
+ "engagement_min": null,
+ "proof": [],
+ "approval_before_posting": false,
+ "required_sound": null,
+ "banned": [],
+ "max_overlap": 0.5
+}
