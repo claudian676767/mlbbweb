@@ -1,6 +1,6 @@
 # Campaign checklist: The Man with the Bag
 
-Campaign id `clouted-man-with-the-bag`, brand Prime Video, Content Rewards. Brief dated 2026-12-04, checklist version `a77bb4f9fc` (changes when the campaign file or the brief changes).
+Campaign id `clouted-man-with-the-bag`, brand Prime Video, Content Rewards. Brief dated 2026-12-04, checklist version `c3ba30eea5` (changes when the campaign file or the brief changes).
 
 1. **Platforms and rates:** TikTok $1.15 per 1,000 views, Instagram Reels $1.15 per 1,000 views, YouTube Shorts $1.15 per 1,000 views.
 2. **Payout:** minimum payout per clip $1.15; cap per clip $250.00; marketplace fee 10%; total budget $6,000.00; $6,000.00 left when checked 04 Dec 14:30 UTC. When the budget runs out, views stop paying.
@@ -9,7 +9,7 @@ Campaign id `clouted-man-with-the-bag`, brand Prime Video, Content Rewards. Brie
 5. **On screen:** "Paid partnership with Prime Video" for the first 4 seconds, at the top inside the app's safe area.
 6. **Profile bio:** nothing required.
 7. **Length:** 15 to 60 seconds; shape 9:16.
-8. **Footage:** footage supplied by the campaign (Google Drive file); from: https://drive.google.com/file/d/1UnEzyWbzMLVLg3UxXnnQt3PGalm_fFYF/view.
+8. **Footage:** approved footage and artwork from the supplied content folder only, including thumbnails; files: bag-was-stolen-extended_9x16.mp4; from: https://drive.google.com/drive/folders/1zA07_aR8_a1ILVPSc8Jecj9rk5eZPfzQ.
 9. **Audience:** no country floor given.
 10. **Engagement:** no floor given.
 11. **Time live:** stays public and unchanged for 30 days; views count for 30 days from the day a clip crosses the payout threshold.

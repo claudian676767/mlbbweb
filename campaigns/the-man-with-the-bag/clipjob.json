@@ -1,0 +1,13 @@
+{
+ "campaign": "campaign.json",
+ "manifest": "clips/manifest.json",
+ "timezone": "UTC",
+ "ai_generated": false,
+ "accounts": [
+  {"name": "Instagram", "platform": "INSTAGRAM", "handle": "@your.instagram", "by_hand": true}
+ ],
+ "posts": [
+  {"id": "bag-stolen-reels", "account": "Instagram", "file": "clips/clip-01.mp4",
+   "caption": "#ad Arnold Schwarzenegger is Santa Claus, someone stole his magic bag, and Alan Ritchson is not buying it. 🎅 The most wonderful heist of the year: The Man with the Bag is now streaming on Prime Video. #TheManwiththeBag #PrimeVideoPartner"}
+ ]
+}
